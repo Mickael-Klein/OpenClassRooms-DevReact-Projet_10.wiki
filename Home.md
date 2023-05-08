@@ -34,7 +34,7 @@ L'utilisateur devra s'authentifier avant de pouvoir accéder aux autres pages qu
 ## Stack Technique
 La proposition actuelle de la stack technique devra être discutée avec le client afin de s'assurer des différentes contraintes techniques et ou demandes spécifiques de sa part.
 
-_**Front end**_: Application **React** codée en Typescript. Possibilité d'avoir rapidement et à coût modéré une application mobile future via React Native. Technologie moderne et évolutive, bénéficiant d'un large support, et recrutement futur d'un dev ou entreprise prestataire aisé pour maintenance ou évolution de l'application. SASS en tant que préprocesseur CSS afin de s'assurer d'une structure d'organisation conventionnelle et simple à maintenir. Les échanges avec l'API back end se feront avec fetch.
+_**Front end**_: Application **React** codée en Typescript. Possibilité d'avoir rapidement et à coût modéré une application mobile future via React Native. Technologie moderne et évolutive, bénéficiant d'un large support, et recrutement futur d'un dev ou entreprise prestataire aisé pour maintenance ou évolution de l'application. **SASS** en tant que préprocesseur CSS afin de s'assurer d'une structure d'organisation conventionnelle et simple à maintenir. Les échanges avec l'API back end se feront avec fetch.
 
 _**Back end**_ : API **NodeJs/Express**, simple à déployer, peu couteuse et bénéficiant de possibilité d'évolution intéressante. Permet de maintenir l'ensemble de la stack en Javascript pour limiter la multiplication des devs sur le projet. Son rôle principal sera de gérer l'authentification, et de communiquer avec la base de donnée pour l'affichage dynamique des données utilisateur.
 
