@@ -24,5 +24,6 @@ L'objectif de la page de connexion sera de permettre aux utilisateurs de s'ident
 
 ## **User Stories**
 
+[User-Story_Connexion.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11443772/User-Story_Connexion.pdf)
 
 ## **Diagramme cas d'usage**
