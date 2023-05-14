@@ -8,7 +8,7 @@ La page de calendrier de Learn@Home correspond à une page de calendrier classiq
 * Si oui, quels autres utilisateurs pourront ils inviter et sous quelles conditions ?
 * Une classification de type d'évènement sera t-elle mise en place avec un rendu visuel différent pour chaque classe ?
 * Est ce que des rappels s'appliqueront automatiquement à l'approche d'un évènement ?
-* Les évènements créé pourront ils être liés à des tâches ?
+* Les évènements créés pourront ils être liés à des tâches ?
 * Un invité à un évènement aura t-il une fonctionnalité de requête au créateur pour une modification de celui-ci ?
 * Les invités à un évènement seront ils notifiés en cas de modification ou suppression de cet évènement ?
 
