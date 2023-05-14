@@ -17,13 +17,17 @@ La page de calendrier de Learn@Home correspond à une page de calendrier classiq
 * Evènements
 * Modale évènement détaillé
 * Modale création d'évènement
+* Modale modification/suppression évènement
 
 ## **User Stories**
-![User-Story_Connexion_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/bbbd7780-0c92-43bc-977b-3ceee54cd5fe)
-![User-Story_Connexion_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/74a0ffdf-30e2-4203-87fc-d6c571424b85)
+![User-Story_Calendrier_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/9f306cdb-e07d-4651-9d1e-f3e2ffed0515)
+![User-Story_Calendrier_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/7878df56-7d78-4360-8e59-f5159363268a)
+
+
 
 ## **Diagramme cas d'usage**
-![Diagramme cas usage Connexion](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/231b8116-061f-4904-a80a-9783bd3e3947)
+
+![Diagramme cas usage Calendrier](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/87017366-73d2-49cc-a1a4-71248850bee6)
 
 
 ## Liens Utiles
