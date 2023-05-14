@@ -31,5 +31,6 @@ La page de calendrier de Learn@Home correspond à une page de calendrier classiq
 
 
 ## Liens Utiles
-* [User-Story_Connexion.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11443927/User-Story_Connexion.pdf)
-* [Diagramme-cas-usage_Connexion.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11444376/Diagramme.cas.usage.Connexion.drawio.pdf)
+* [User-Story_Calendrier.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11472492/User-Story_Calendrier.pdf)
+* [Diagramme cas usage Calendrier.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11472493/Diagramme.cas.usage.Calendrier.pdf)
+
