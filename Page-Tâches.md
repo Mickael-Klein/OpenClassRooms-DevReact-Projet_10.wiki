@@ -1,17 +1,15 @@
 # **Page Tâches**
 
 ## **Objectif**
-Cette page sert de page principale et regroupe un récapitulatif de toutes les informations récentes et importantes en provenance des autres pages : chat, calendrier, gestion des tâches.
+Cette page permets aux étudiants de prendre connaissance de leurs tâches et d'en créer pour eux même, et aux bénévoles de créer des tâches pour les élèves qu'ils suivent.
 
 
 ### **Questions Client**
-* Le client souhaite t-il qu'une zone (hero) de la page serve d'encart de communication pour les informations qu'il souhaiterait communiquer à tous les utilisateurs ? (update, events...)
-* Si oui (cf question 1), les élèves et bénévoles verront ils les mêmes informations ?
-* Si non (cf question 1), le client souhaite t-il un système de popup pour communiquer les informations aux utilisateurs ?
-* Le récapitulatif des tâches sera t-il affiché par ordre de date ou par importance (si note d'importance existe) ?
-* En temps qu'enseignant, le nom de l'élève a qui une tâche a été confiée apparait il dans la tâche située dans le récapitulatif ?
-* La déconnexion de l'utilisateur peut elle se faire depuis toutes les pages à partir d'un icone de profil qui afficherait un encadré de paramètre du compte avec une option de déconnexion ?
-* Une rubrique "mon compte" doit elle être créée ? Si oui doit elle être accessible depuis le top navigation menu ou depuis un encadré de paramètre du compte visible sur l'icone de profil du compte dans le coin supérieur droit et visible sur l'ensemble des pages ?
+* Quelles informations contiennent les tâches ?
+* Sont elles cliquables ? Si oui quels actions ou informations a partir de la modale qui s'ouvrirait ? (plus d'infos, édition...)
+* Un élève peut il modifier ou faire une demande de modification sur une tâche qui lui a été assignée ?
+* Un changement visuel se fait il en fonction du statut de la tâche ? (délai, importance...)
+* Les tâches restent elles visible après leur complétion ? (si oui combien de temps et avec quelle apparence)
 
 ### **Composants à développer**
 * Top navigation bar (global)
