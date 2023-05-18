@@ -14,7 +14,7 @@ Cette page sert de page principale et regroupe un récapitulatif de toutes les i
 * Une rubrique "mon compte" doit elle être créée ? Si oui doit elle être accessible depuis le top navigation menu ou depuis un encadré de paramètre du compte visible sur l'icone de profil du compte dans le coin supérieur droit et visible sur l'ensemble des pages ?
 
 ### **Composants à développer**
-* Top navigation bar (global)
+* Top navigation menu (global)
 * Récapitulatif tâches à effectuer ou corriger selon statut utilisateur
 * Liste des évènements à venir
 * Compteur de messages non lus
