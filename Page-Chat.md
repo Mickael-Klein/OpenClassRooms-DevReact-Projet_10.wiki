@@ -1,35 +1,38 @@
 # **Page Chat**
 
 ## **Objectif**
-La page de calendrier de Learn@Home correspond à une page de calendrier classique, sur laquelle s’affichent les différents événements, rendez-vous de l’utilisateur. Les utilisateurs pourront créer des évènements ou rendez-vous.
+L’interface de chat intègre un système de discussion instantané entre élèves et bénévoles. Elle permet aussi d’accéder à l’historique des conversations, et d’ajouter ou supprimer un contact.
+
 
 ### **Questions Client**
-* Est ce que tous les types d'utilisateurs peuvent créer des évènements ?
-* Si oui, quels autres utilisateurs pourront ils inviter et sous quelles conditions ?
-* Une classification de type d'évènement sera t-elle mise en place avec un rendu visuel différent pour chaque classe ?
-* Est ce que des rappels s'appliqueront automatiquement à l'approche d'un évènement ?
-* Les évènements créés pourront ils être liés à des tâches ?
-* Un invité à un évènement aura t-il une fonctionnalité de requête au créateur pour une modification de celui-ci ?
-* Les invités à un évènement seront ils notifiés en cas de modification ou suppression de cet évènement ?
+* Lors de l'ouverture de la page de chat, quel contenu afficher ? (liste derniers messages, ensemble des conversations, dernière conversation ouverte)
+* L'ajout d'une autre personne se fait automatiquement ou sous la forme d'un lien d'invitation ?
+* Quelles informations sont à fournir pour l'ajout d'un contact ? (mail, pseudo)
+* Est il possible de "réagir" ou "répondre" à un message spécifique ?
+* Est il possible d'éditer ou supprimer un message spécifique que l'utilisateur a envoyé ?
+* Sera t-il possible de partager des pièces jointes ? Si oui, quoi et comment ? (lien de téléchargement, affichage direct dans la conversation...)
+* Des discussions avec plusieurs personnes (plus de deux) sont elles possibles ?
+* Lors de la suppression d'un contact, est ce que l'historique de la conversation avec cette personne est supprimé ?
 
 ### **Composants à développer**
-* Calendrier et navigation calendrier
-* Evènements
-* Modale évènement détaillé
-* Modale création d'évènement
-* Modale modification/suppression évènement
+* Barre latérale des conversations
+* Interface chat + message
+* Liste des contacts
+* Bouton ajout contact + modale d'ajout
+* Bouton "3 petits points verticaux" d'option + encadré des options de conversation
+* Bouton suppression + modale de confirmation de suppression
 
 ## **User Stories**
-![User-Story_Calendrier_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/9f306cdb-e07d-4651-9d1e-f3e2ffed0515)
-![User-Story_Calendrier_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/7878df56-7d78-4360-8e59-f5159363268a)
-
+![User-Story_Chat_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/912e001f-22ba-40f3-b8a8-ca872bae9979)
+![User-Story_Chat_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/ae5dfec1-5532-4b78-bd22-af7bbcf5910d)
 
 
 ## **Diagramme cas d'usage**
 
-![Diagramme cas usage Calendrier](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/87017366-73d2-49cc-a1a4-71248850bee6)
+![Diagramme_cas_usage-chat](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/9736d39f-d9bb-45c6-87fc-823263ae8f70)
+
 
 
 ## Liens Utiles
-* [User-Story_Calendrier.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11472492/User-Story_Calendrier.pdf)
-* [Diagramme cas usage Calendrier.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11472493/Diagramme.cas.usage.Calendrier.pdf)
+* [User-Story_Chat.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11508014/User-Story_Chat.pdf)
+* [Diagramme_cas_usage-chat.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11508016/Diagramme_cas_usage-chat.drawio.pdf)
