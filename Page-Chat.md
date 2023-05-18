@@ -15,6 +15,7 @@ L’interface de chat intègre un système de discussion instantané entre élè
 * Lors de la suppression d'un contact, est ce que l'historique de la conversation avec cette personne est supprimé ?
 
 ### **Composants à développer**
+* Top navigation menu (global)
 * Barre latérale des conversations
 * Interface chat + message
 * Liste des contacts
