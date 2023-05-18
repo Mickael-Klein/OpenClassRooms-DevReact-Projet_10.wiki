@@ -19,6 +19,7 @@ L'objectif de la page de connexion sera de permettre aux utilisateurs de s'ident
 * Dans quelle section du profil utilisateur souhaitez vous mettre la fonctionnalité de changement de mot de passe ?
 
 ### **Composants à développer**
+* Top navigation menu (global)
 * Formulaire
 * Eléments formulaire (champs, boutons, ...etc)
 * Captcha
