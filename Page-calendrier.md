@@ -13,6 +13,7 @@ La page de calendrier de Learn@Home correspond à une page de calendrier classiq
 * Les invités à un évènement seront ils notifiés en cas de modification ou suppression de cet évènement ?
 
 ### **Composants à développer**
+* Top navigation menu (global)
 * Calendrier et navigation calendrier
 * Evènements
 * Modale évènement détaillé
