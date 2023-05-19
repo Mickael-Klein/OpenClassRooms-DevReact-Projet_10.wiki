@@ -20,8 +20,9 @@ L'objectif de la page de connexion sera de permettre aux utilisateurs de s'ident
 
 ### **Composants à développer**
 * Top navigation menu (global)
-* Formulaire
-* Eléments formulaire (champs, boutons, ...etc)
+* Formulaire de connexion
+* Formulaire d'inscription
+* Formulaire de récupération de mot de passe
 * Captcha
 
 ## **User Stories**
