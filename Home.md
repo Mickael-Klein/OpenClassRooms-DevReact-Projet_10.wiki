@@ -14,9 +14,9 @@ La documentation présente l'ensemble des pages qui seront présentes dans l'app
 * Les user stories
 * Un diagramme de cas d'usage
 
-Les maquettes du site ont été réalisées via figma et sont disponibles ici: [Maquettes Learn@Home](#)
+Les maquettes du site ont été réalisées via figma et sont disponibles ici: [Maquettes Learn@Home](https://www.figma.com/file/OpRZc0CxagMZIhrlXu8P9O/Learn%40Home?type=design&node-id=0-1&t=fiyhHAIVWpNXnZnT-0)
 
-Un projet github a également été créé et contient le Kanban de la réalisation du projet: [Kanban Learn@Home](#)
+Un projet github a également été créé et contient le Kanban de la réalisation du projet: [Kanban Learn@Home](https://github.com/users/Mickael-Klein/projects/6)
 
 
 ## **Structure de l'application**
