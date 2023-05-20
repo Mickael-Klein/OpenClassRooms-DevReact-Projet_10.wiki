@@ -47,4 +47,4 @@ _**Hebergement**_: L'application sera hébergée sur **AWS**, qui offre une infr
 
 ## **Liens Utiles**
 * [Maquettes de l'application](#)
-* [Kanban Learn@Home](#)
+* [Kanban Learn@Home](https://github.com/users/Mickael-Klein/projects/6)
