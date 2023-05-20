@@ -42,7 +42,7 @@ _**Back end**_ : API **NodeJs/Express**, simple à déployer, peu couteuse et b�
 
 _**Database**_ : Base de donnée **MongoDB**, base de données NoSQL flexible, performante et évolutive. Capable de gérer des pics de trafic importants, de stocker des données de différents types ce qui est souhaitable pour l'application (données utilisateurs, chat, données géospatiales etc...) 
 
-_**Hebergement**_: L'application sera hébergée sur **AWS**, qui offre une infrastructure cloud évolutive et facilement scalable. Cela permettra de répondre à d'éventuels pics de trafic sans impacter les performances de l'application. De plus, la gestion des coûts sera maitrisée car AWS est un service payOnUse, ce qui signifie que les coûts ne seront facturés que pour les ressources utilisées.
+_**Hebergement**_: L'application sera hébergée sur **AWS**, qui offre une infrastructure cloud évolutive et facilement scalable. Cela permettra de répondre à d'éventuels pics de trafic sans impacter les performances de l'application. De plus, la gestion des coûts sera maitrisée car AWS est un service "pay as you go", ce qui signifie que les coûts ne seront facturés que pour les ressources utilisées.
 
 
 ## **Liens Utiles**
