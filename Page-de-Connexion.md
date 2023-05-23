@@ -30,9 +30,10 @@ L'objectif de la page de connexion sera de permettre aux utilisateurs de s'ident
 ![User-Story_Connexion_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/74a0ffdf-30e2-4203-87fc-d6c571424b85)
 
 ## **Diagramme cas d'usage**
-![Diagramme cas usage Connexion](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/231b8116-061f-4904-a80a-9783bd3e3947)
+![Diagramme_cas_usage-Connexion](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/55f54aff-7560-4de8-96c0-2770c93686ee)
+
 
 
 ## Liens Utiles
 * [User-Story_Connexion.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11443927/User-Story_Connexion.pdf)
-* [Diagramme-cas-usage_Connexion.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11444376/Diagramme.cas.usage.Connexion.drawio.pdf)
+* [Diagramme_cas_usage-Connexion.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542568/Diagramme_cas_usage-Connexion.drawio.pdf)
