@@ -26,9 +26,9 @@ Cette page permets aux étudiants de prendre connaissance de leurs tâches et d'
 
 
 ## **Diagramme cas d'usage**
-![Diagramme_cas_usage-taches drawio](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/b85c227d-bdbb-46ca-9e50-f6aa6985f497)
+![Diagramme_cas_usage-Tâches](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/c525a0d0-babb-410f-92a4-54401ba34436)
 
 
 ## Liens Utiles
 * [User-Stories_taches.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11517568/User-Stories_taches.pdf)
-* [Diagramme_cas_usage-taches.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11517562/Diagramme_cas_usage-taches.drawio.pdf)
+* [Diagramme_cas_usage-Tâches.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542609/Diagramme_cas_usage-Taches.drawio.pdf)
