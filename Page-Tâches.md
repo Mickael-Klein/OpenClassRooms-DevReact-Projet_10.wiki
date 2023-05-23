@@ -21,8 +21,8 @@ Cette page permets aux étudiants de prendre connaissance de leurs tâches et d'
 * Modale création tâche + formulaire
 
 ## **User Stories**
-![User-Story_taches_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/37058522-8bb6-4ff4-a666-be72c0799356)
-![User-Story_taches_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/4eb76410-3ddb-47d6-b37d-8918a5a084f4)
+![User-Stories_taches-1](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/71306ec9-96f3-4ead-8086-da77722fb871)
+![User-Stories_taches-2](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/8064d40a-89ec-4f88-8c09-d0a0091ca645)
 
 
 ## **Diagramme cas d'usage**
@@ -30,5 +30,5 @@ Cette page permets aux étudiants de prendre connaissance de leurs tâches et d'
 
 
 ## Liens Utiles
-* [User-Stories_taches.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11517568/User-Stories_taches.pdf)
+* [User-Stories_taches.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11545502/User-Stories_taches.pdf)
 * [Diagramme_cas_usage-Tâches.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542609/Diagramme_cas_usage-Taches.drawio.pdf)
