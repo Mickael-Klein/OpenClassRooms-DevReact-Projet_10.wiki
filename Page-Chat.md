@@ -29,11 +29,11 @@ L’interface de chat intègre un système de discussion instantané entre élè
 
 
 ## **Diagramme cas d'usage**
-
-![Diagramme_cas_usage-chat](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/9736d39f-d9bb-45c6-87fc-823263ae8f70)
+![Diagramme_cas_usage-Chat](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/8dca3823-322d-4602-aae0-de3e1907bcd4)
 
 
 
 ## Liens Utiles
 * [User-Story_Chat.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11508014/User-Story_Chat.pdf)
-* [Diagramme_cas_usage-chat.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11508016/Diagramme_cas_usage-chat.drawio.pdf)
+* [Diagramme_cas_usage-Chat.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542593/Diagramme_cas_usage-Chat.drawio.pdf)
+
