@@ -24,8 +24,8 @@ L’interface de chat intègre un système de discussion instantané entre élè
 * Bouton suppression + modale de confirmation de suppression
 
 ## **User Stories**
-![User-Story_Chat_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/912e001f-22ba-40f3-b8a8-ca872bae9979)
-![User-Story_Chat_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/ae5dfec1-5532-4b78-bd22-af7bbcf5910d)
+![User-Stories_Chat-1](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/9e77de33-e7c0-4a66-b0ff-2d6ffd1ea555)
+![User-Stories_Chat-2](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/7717cfd0-7c43-4cc4-8bf2-87c6fe6a4e76)
 
 
 ## **Diagramme cas d'usage**
@@ -34,6 +34,6 @@ L’interface de chat intègre un système de discussion instantané entre élè
 
 
 ## Liens Utiles
-* [User-Story_Chat.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11508014/User-Story_Chat.pdf)
+* [User-Stories_Chat.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11545480/User-Stories_Chat.pdf)
 * [Diagramme_cas_usage-Chat.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542593/Diagramme_cas_usage-Chat.drawio.pdf)
 
