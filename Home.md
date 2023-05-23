@@ -48,3 +48,4 @@ _**Hebergement**_: L'application sera hébergée sur **AWS**, qui offre une infr
 ## **Liens Utiles**
 * [Maquettes de l'application](https://www.figma.com/file/OpRZc0CxagMZIhrlXu8P9O/Learn%40Home?type=design&node-id=0-1&t=fiyhHAIVWpNXnZnT-0)
 * [Kanban Learn@Home](https://github.com/users/Mickael-Klein/projects/6)
+* [Klein_Mickael_1_diagramme_cas_usage_052023.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542650/Klein_Mickael_1_diagramme_cas_usage_052023.pdf)
