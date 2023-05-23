@@ -20,10 +20,9 @@ La page de calendrier de Learn@Home correspond à une page de calendrier classiq
 * Modale création d'évènement
 * Modale modification/suppression évènement
 
-## **User Stories**
-![User-Story_Calendrier_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/9f306cdb-e07d-4651-9d1e-f3e2ffed0515)
-![User-Story_Calendrier_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/7878df56-7d78-4360-8e59-f5159363268a)
-
+## **User 
+![User-Stories_taches-1](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/d1086158-a927-4bf0-b0b4-a515d289b5b8)
+![User-Stories_taches-2](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/ff525e0b-0b9a-409a-a62d-e337b25200fc)
 
 
 ## **Diagramme cas d'usage**
@@ -32,7 +31,7 @@ La page de calendrier de Learn@Home correspond à une page de calendrier classiq
 
 
 ## Liens Utiles
-* [User-Story_Calendrier.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11472492/User-Story_Calendrier.pdf)
+* [User-Stories_Calendrier.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11545352/User-Stories_Calendrier.pdf)
 * [Diagramme_cas_usage-Calendrier.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542580/Diagramme_cas_usage-Calendrier.drawio.pdf)
 
 
