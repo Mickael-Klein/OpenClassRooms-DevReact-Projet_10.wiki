@@ -20,13 +20,14 @@ Cette page sert de page principale et regroupe un récapitulatif de toutes les i
 * Compteur de messages non lus
 
 ## **User Stories**
-![User-Story_dashboard_page-0001](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/b165e9fa-43ca-4d9c-b4af-0aeac5d875ab)
-![User-Story_dashboard_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/aaa206f5-deb1-4910-986c-f80a150b33ee)
+![User-Stories_dashboard-1](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/58105d41-91c1-41dc-b7fb-b7bb6fdae344)
+![User-Stories_dashboard-2](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/50c8ae30-f5c9-41ab-9e81-2872be2b906f)
+
 
 ## **Diagramme cas d'usage**
 ![Diagramme_cas_usage-Dashboard](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/5f9b8fe1-28a4-4f20-b0e1-30b9028ce321)
 
 
 ## Liens Utiles
-* [User-Story_dashboard.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11509901/User-Story_dashboard.pdf)
+* [User-Stories_dashboard.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11545386/User-Stories_dashboard.pdf)
 * [Diagramme_cas_usage-Dashboard.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542602/Diagramme_cas_usage-Dashboard.drawio.pdf)
