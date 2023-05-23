@@ -24,8 +24,9 @@ Cette page sert de page principale et regroupe un récapitulatif de toutes les i
 ![User-Story_dashboard_page-0002](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/aaa206f5-deb1-4910-986c-f80a150b33ee)
 
 ## **Diagramme cas d'usage**
-![Diagramme_cas_usage-dashboard drawio](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/127ed38f-6860-4d6f-b74c-f328b4669fbb)
+![Diagramme_cas_usage-Dashboard](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/assets/107414741/5f9b8fe1-28a4-4f20-b0e1-30b9028ce321)
+
 
 ## Liens Utiles
 * [User-Story_dashboard.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11509901/User-Story_dashboard.pdf)
-* [Diagramme_cas_usage-dashboard.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11509904/Diagramme_cas_usage-dashboard.drawio.pdf)
+* [Diagramme_cas_usage-Dashboard.drawio.pdf](https://github.com/Mickael-Klein/OpenClassRooms-DevReact-Projet_10/files/11542602/Diagramme_cas_usage-Dashboard.drawio.pdf)
